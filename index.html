@@ -11,6 +11,79 @@
     <meta name="description" content="Apostrophe Official Website">
 
     <link rel="stylesheet" href="css/style.css?v=3">
+
+    <style>
+        #music .release-card {
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+            align-items: center;
+            gap: clamp(1.5rem, 5vw, 4rem);
+            max-width: 940px;
+            margin: 0 auto;
+            padding: clamp(1.25rem, 5vw, 3.5rem);
+            border: 1px solid #744448;
+            background: radial-gradient(ellipse at top right, #471c21, #151112 65%);
+            color: #fff5f5;
+            text-align: left;
+        }
+
+        #music .release-artwork {
+            display: block;
+            width: 100%;
+            aspect-ratio: 1;
+            object-fit: contain;
+            background: #100d0e;
+            box-shadow: 0 12px 28px #0009;
+        }
+
+        #music .release-date {
+            margin: 0;
+            color: #f7abb0;
+            font-size: 0.875rem;
+            letter-spacing: 0.16em;
+        }
+
+        #music .release-title {
+            margin: 0.2em 0 0.45em;
+            color: inherit;
+            font-size: clamp(3rem, 8vw, 6rem);
+            line-height: 1;
+            letter-spacing: -0.04em;
+        }
+
+        #music .release-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 44px;
+            padding: 0.65rem 1.4rem;
+            background: #f4b4b8;
+            color: #211114;
+            font-weight: 700;
+            text-decoration: none;
+        }
+
+        #music .release-link:hover,
+        #music .release-link:focus-visible {
+            background: #fff5f5;
+        }
+
+        #music .release-link:focus-visible {
+            outline: 2px solid #fff5f5;
+            outline-offset: 4px;
+        }
+
+        @media (max-width: 640px) {
+            #music .release-card {
+                grid-template-columns: minmax(0, 1fr);
+            }
+
+            #music .release-artwork {
+                max-width: 360px;
+                margin-inline: auto;
+            }
+        }
+    </style>
 </head>
 
 
@@ -108,6 +181,18 @@
 
                 <article class="news-item">
 
+                    <time datetime="2026-12-01">2026.12.01</time>
+
+                    <p>
+                        <a href="https://linkco.re/sygXfg3n?lang=ja" target="_blank" rel="noopener noreferrer">
+                            シングル「Spider」配信開始
+                        </a>
+                    </p>
+
+                </article>
+
+                <article class="news-item">
+
                     <time>2026.09.08</time>
 
                     <p>
@@ -195,17 +280,21 @@
             </div>
 
 
-            <div class="coming-soon">
+            <article class="release-card" aria-labelledby="spider-title">
+                <img class="release-artwork" src="images/S__129654789.jpg"
+                    alt="Spiderのリリース画像" loading="lazy">
 
-                <p class="coming-title">
-                    COMING SOON
-                </p>
-
-                <p>
-                    NEW MUSIC IS COMING.
-                </p>
-
-            </div>
+                <div>
+                    <p class="release-date">
+                        <time datetime="2026-12-01">2026.12.01</time> 配信開始
+                    </p>
+                    <h3 id="spider-title" class="release-title">Spider</h3>
+                    <a class="release-link" href="https://linkco.re/sygXfg3n?lang=ja"
+                        target="_blank" rel="noopener noreferrer">
+                        配信サービスで聴く
+                    </a>
+                </div>
+            </article>
 
         </section>
 
